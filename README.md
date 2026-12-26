@@ -26,7 +26,7 @@
 # 前提：Ubuntu / Debian 服务器，root，ARTEX 已装好能登录；微信 Linux 版 .deb 已下载到服务器
 sudo -i
 mkdir -p /opt/wmp && cd /opt/wmp
-unzip wmp-artex-*.zip && cd wmp-artex-*          # 之后都在这个目录（包根）下执行
+unzip wmp-artex.zip && cd wmp-artex          # 之后都在这个目录（包根）下执行
 
 apt install -y ./wechat_*_amd64.deb            # 1 微信（路径按实际改）
 
